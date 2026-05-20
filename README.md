@@ -40,25 +40,17 @@ I'm a software creator with a passion for making apps that solve everyday proble
 - **[Treely](https://github.com/rudra-mondal/treely):** A beautiful and powerful command-line directory tree generator with advanced filtering and code-viewing capabilities.
 - **[Aperture EPUB Reader](https://github.com/rudra-mondal/aperture-epub-reader):** Aperture allows you to manage a local library of EPUB files, read them in a beautifully styled, distraction-free view, and listen to your books with high-quality, natural-sounding voices.
 
-<p align="center">
-  <a href="https://github.com/rudra-mondal/youtube-downloader" target="_blank" rel="noopener noreferrer">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=rudra-mondal&repo=youtube-downloader&theme=radical&show_icons=true" alt="YouTube Downloader Readme Card" />
-  </a>
-  <a href="https://github.com/rudra-mondal/treely" target="_blank" rel="noopener noreferrer">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=rudra-mondal&repo=treely&theme=radical&show_icons=true" alt="Treely Readme Card" />
-  </a>
-  <a href="https://github.com/rudra-mondal/aperture-epub-reader" target="_blank" rel="noopener noreferrer">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=rudra-mondal&repo=aperture-epub-reader&theme=radical&show_icons=true" alt="Aperture EPUB Reader Readme Card" />
-  </a>
-</p>
+|    <a href="https://github.com/rudra-mondal/youtube-downloader" target="_blank" rel="noopener noreferrer"><img src="https://github-readme-stats-anuraghazra1.vercel.app/api/pin/?username=rudra-mondal&repo=youtube-downloader&theme=radical&show_icons=true" alt="YouTube Downloader (opens in a new tab)" /></a>    | <a href="https://github.com/rudra-mondal/treely" target="_blank" rel="noopener noreferrer"><img src="https://github-readme-stats-anuraghazra1.vercel.app/api/pin/?username=rudra-mondal&repo=treely&theme=radical&show_icons=true" alt="Treely (opens in a new tab)" /></a> |
+| :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: |
+| <a href="https://github.com/rudra-mondal/aperture-epub-reader" target="_blank" rel="noopener noreferrer"><img src="https://github-readme-stats-anuraghazra1.vercel.app/api/pin/?username=rudra-mondal&repo=aperture-epub-reader&theme=radical&show_icons=true" alt="Aperture EPUB Reader (opens in a new tab)" /></a> |                                                                                                                                                                                                                                                                             |
 
 ---
 
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=rudra-mondal&show_icons=true&theme=radical&count_private=true" alt="Rudra's GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rudra-mondal&layout=compact&theme=radical" alt="Top Languages" />
+  <img src="https://github-readme-stats-anuraghazra1.vercel.app/api?username=rudra-mondal&show_icons=true&theme=radical&count_private=true" alt="Rudra's GitHub Stats" />
+  <img src="https://github-readme-stats-anuraghazra1.vercel.app/api/top-langs/?username=rudra-mondal&layout=compact&theme=radical" alt="Top Languages" />
 </p>
 
 <p align="center">
